@@ -1,7 +1,7 @@
 # RL Performance Calculator (React)
 
 ## Description
-RL Performance Calculator est un site React qui permet de suivre et d'analyser les performances des joueurs dans Rocket League. Il calcule les scores en fonction de diverses actions de jeu et détermine les meilleurs joueurs dans différentes catégories.
+RL Performance Calculator est un site Web React qui permet de suivre et d'analyser les performances des joueurs dans Rocket League. Il calcule les scores en fonction de diverses actions de jeu et détermine les meilleurs joueurs dans différentes catégories.
 
 ## Fonctionnalités
 - Saisie des statistiques de jeu pour plusieurs joueurs
@@ -46,7 +46,7 @@ Les contributions à ce projet sont les bienvenues. N'hésitez pas à forker le 
 - v1.0 : Version initiale
 
 ## Précision
-RL Performance Calculator existe également en version C#. Voici le lien du projet : https://github.com/EnzoBG03/RL-Performance-Calculator-CSharp
+RL Performance Calculator existe également en version desktop, construite avec C#. Voici le lien du dépôt de cette version : https://github.com/EnzoBG03/RL-Performance-Calculator-CSharp
 
 ## Auteur
 Enzo BENOIST-GIMET
