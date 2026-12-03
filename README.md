@@ -38,6 +38,7 @@ RL Performance Calculator est un site Web React qui permet de suivre et d'analys
 Les contributions à ce projet sont les bienvenues. N'hésitez pas à forker le projet et à soumettre vos pull requests.
 
 ## Versions
+- v2.0.1 : Résolution de vulnérabilités Web
 - v2.0 : Refonte complète du style graphique du site
 - v1.2.1 : Ajustements graphiques
 - v1.2.0 : Mise en place d'un mode sombre/clair et mises à jour graphiques
